@@ -11,6 +11,12 @@
  *   consistent gaps, padding, and text spacing. Preview verification pending.
  * - AI: Copilot SDK in VS Code, 2026-12-02. Asked to center every heading.
  *   Help: shared text-alignment rule. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-02. Asked to move the right-side
+ *   elements up and align their spacing. Help: placed sections in the
+ *   page grid. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-02. Asked to restore the title
+ *   box's normal size. Help: aligned the box to the start of its grid row.
+ *   Preview verification pending.
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
@@ -45,53 +51,50 @@ h1 {
 
 /* AI-generated code starts here — tool: Copilot SDK in VS Code
    Student prompts: Put the opening sections on the left and requirements
-   and menus on the right; make spacing even between columns, sections,
-   and inside each section box; center every heading. */
+   and menus on the right; make spacing even; center headings; move the
+   right-side elements up; keep the title box at its content height. */
 .page-wrapper {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
   gap: 24px;
   background: transparent;
+  grid-template-areas:
+    "header requirements"
+    "intro sidebar"
+    "explanation sidebar"
+    "participation sidebar";
 }
 
 .page-wrapper > header {
-  grid-column: 1;
-  grid-row: 1;
+  grid-area: header;
+  align-self: start;
 }
 
 .page-wrapper > .intro {
   display: grid;
   gap: 24px;
-  grid-column: 1;
-  grid-row: 2;
+  grid-area: intro;
 }
 
 .page-wrapper > .main {
-  grid-column: 1 / -1;
-  grid-row: 3;
-  display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-  gap: 24px;
+  /* Removes main's box so its child sections can use the page grid. */
+  display: contents;
 }
 
 #zen-explanation {
-  grid-column: 1;
-  grid-row: 1;
+  grid-area: explanation;
 }
 
 #zen-participation {
-  grid-column: 1;
-  grid-row: 2;
+  grid-area: participation;
 }
 
 #zen-requirements {
-  grid-column: 2;
-  grid-row: 1;
+  grid-area: requirements;
 }
 
 .page-wrapper > .sidebar {
-  grid-column: 2;
-  grid-row: 4;
+  grid-area: sidebar;
 }
 
 .page-wrapper > .sidebar .wrapper {
