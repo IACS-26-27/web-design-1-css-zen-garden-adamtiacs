@@ -9,6 +9,8 @@
  * - AI: Copilot SDK in VS Code, 2026-12-02. Asked to even out column,
  *   section, and inside-box spacing. Help: explicit grid placement and
  *   consistent gaps, padding, and text spacing. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-02. Asked to center every heading.
+ *   Help: shared text-alignment rule. Preview verification pending.
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
@@ -44,7 +46,7 @@ h1 {
 /* AI-generated code starts here — tool: Copilot SDK in VS Code
    Student prompts: Put the opening sections on the left and requirements
    and menus on the right; make spacing even between columns, sections,
-   and inside each section box. */
+   and inside each section box; center every heading. */
 .page-wrapper {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
@@ -132,3 +134,10 @@ h1 {
 }
 
 /* AI-generated code ends here */
+
+h1,
+h2,
+h3,
+h4 {
+  text-align: center;
+}
