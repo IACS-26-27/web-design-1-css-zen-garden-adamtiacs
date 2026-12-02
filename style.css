@@ -3,7 +3,12 @@
  * Design name: [your design name]
  * Portfolio: [your published portfolio URL, when ready]
  * License: [choose a license]
- * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
+ * Acknowledgments/Sources:
+ * - AI: Copilot SDK in VS Code, 2026-12-02. Earlier help: left/right grid
+ *   layout and reduced grid gaps. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-02. Asked to even out column,
+ *   section, and inside-box spacing. Help: explicit grid placement and
+ *   consistent gaps, padding, and text spacing. Preview verification pending.
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
@@ -37,24 +42,33 @@ h1 {
 }
 
 /* AI-generated code starts here — tool: Copilot SDK in VS Code
-   Student prompt: Put the header through Rules of the Garden on the left,
-   and Requirements plus the menus on the right. */
+   Student prompts: Put the opening sections on the left and requirements
+   and menus on the right; make spacing even between columns, sections,
+   and inside each section box. */
 .page-wrapper {
   display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: 32px;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 24px;
 }
 
-.page-wrapper>header,
-.page-wrapper>.intro {
+.page-wrapper > header {
   grid-column: 1;
+  grid-row: 1;
 }
 
-.page-wrapper>.main {
-  grid-column: 1 / -1;
+.page-wrapper > .intro {
   display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: 32px;
+  gap: 24px;
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.page-wrapper > .main {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 24px;
 }
 
 #zen-explanation {
@@ -72,8 +86,49 @@ h1 {
   grid-row: 1;
 }
 
-.page-wrapper>.sidebar {
+.page-wrapper > .sidebar {
   grid-column: 2;
+  grid-row: 4;
+}
+
+.page-wrapper > .sidebar .wrapper {
+  display: grid;
+  gap: 24px;
+}
+
+.page-wrapper > header,
+#zen-summary,
+#zen-preamble,
+#zen-explanation,
+#zen-participation,
+#zen-requirements,
+#design-selection,
+#design-archives,
+#zen-resources {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 20px;
+  border: 2px solid #9d43d2;
+  border-radius: 12px;
+  background: rgba(243, 224, 255, 0.94);
+}
+
+.page-wrapper > header > *,
+#zen-summary > *,
+#zen-preamble > *,
+#zen-explanation > *,
+#zen-participation > *,
+#zen-requirements > *,
+#design-selection > *,
+#design-archives > *,
+#zen-resources > * {
+  margin: 0;
+}
+
+.page-wrapper ul {
+  margin: 0;
 }
 
 /* AI-generated code ends here */
