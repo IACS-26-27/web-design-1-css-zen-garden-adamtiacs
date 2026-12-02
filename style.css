@@ -6,6 +6,7 @@
  * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 * { box-sizing: border-box; }
 body { margin: 0; background: #edf0f2; color: #20242a; font-family: system-ui, sans-serif; line-height: 1.6; }
 .page-wrapper { max-width: 60rem; margin: auto; padding: 1rem; background: #fff; }
@@ -25,8 +26,54 @@ not sure yet though */
   background-attachment: fixed;
 }
 
-h1 {
-  display: flex;
-  justify-content: left;
-  align-items: center;
+body {
+  font-family: "Montserrat", sans-serif;
 }
+h1 {
+  text-align: center;
+  font-size: 40px;
+  color: #ffb7ef;
+  font-weight: 900;
+}
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: Put the header through Rules of the Garden on the left,
+   and Requirements plus the menus on the right. */
+.page-wrapper {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+}
+
+.page-wrapper>header,
+.page-wrapper>.intro {
+  grid-column: 1;
+}
+
+.page-wrapper>.main {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+}
+
+#zen-explanation {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+#zen-participation {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+#zen-requirements {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.page-wrapper>.sidebar {
+  grid-column: 2;
+}
+
+/* AI-generated code ends here */
