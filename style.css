@@ -17,6 +17,10 @@
  * - AI: Copilot SDK in VS Code, 2026-12-02. Asked to restore the title
  *   box's normal size. Help: aligned the box to the start of its grid row.
  *   Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked to move the left boxes
+ *   up by removing the large gap below the title. Help: changed the grid
+ *   rows so Requirements no longer determines the title row's height.
+ *   Preview verification pending.
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
@@ -137,6 +141,18 @@ h1 {
   margin: 0;
 }
 
+/* AI-generated code ends here */
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Move the boxes on the left up; there is a huge empty
+   space below the Beauty of CSS Design box." */
+.page-wrapper {
+  grid-template-areas:
+    "header ."
+    "intro requirements"
+    "explanation sidebar"
+    "participation sidebar";
+}
 /* AI-generated code ends here */
 
 h1,
