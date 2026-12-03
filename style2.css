@@ -255,3 +255,18 @@ a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
   }
 }
 /* AI-generated code ends here */
+
+/* BEGIN MOBILE RULES */
+@media only screen and (max-width: 767px) {
+
+}
+
+/* BEGIN MEDIUM WIDTH RULES */
+@media only screen and (min-width: 768px) and (max-width: 1399px) {
+
+}
+
+/* BEGIN WIDE SCREEN RULES */
+@media only screen and (min-width: 1400px) {
+  
+}
