@@ -31,10 +31,29 @@
  * - AI: Copilot SDK in VS Code, 2026-12-03. Asked to remove the information
  *   box outlines. Help: removed the border while keeping square corners.
  *   Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked to use Poppins from
+ *   Google Fonts. Help: applied Poppins site-wide with a sans-serif
+ *   fallback. Preview verification pending.
+ * - Font: Poppins, Google Fonts (https://fonts.google.com/specimen/Poppins),
+ *   SIL Open Font License 1.1.
  **********************************/
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Make it Poppins font Google Font." */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+/* AI-generated code ends here */
+
 /* Starter CSS: replace these choices with your own design. */
 * { box-sizing: border-box; }
-body { margin: 0; background: #e7efe7; color: #20242a; font-family: system-ui, sans-serif; line-height: 1.6; }
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Make it Poppins font Google Font." */
+body {
+  margin: 0;
+  background: #e7efe7;
+  color: #20242a;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+}
+/* AI-generated code ends here */
 .page-wrapper { max-width: 960px; margin: auto; padding: 16px; background: #fff; }
 h1, h2, h3, h4 { line-height: 1.2; }
 a { color: #174c82; }
