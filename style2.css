@@ -28,6 +28,9 @@
  *   header picture and its title text. Help: added a brief background pan
  *   and title entrance, with reduced-motion support. Preview verification
  *   pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked to remove the information
+ *   box outlines. Help: removed the border while keeping square corners.
+ *   Preview verification pending.
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
 * { box-sizing: border-box; }
@@ -100,13 +103,11 @@ a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
    including Requirements, with colors that fit the typography"; "Make
    them all different colored and not curved"; "Use the previous
    pink/purple color for the box outlines"; "Make the box colors better
-   match the typography." */
+   match the typography"; "Remove the box outline." */
 .intro > *,
 .main.supporting > *,
 .sidebar .wrapper > * {
   color: #281629;
-  border: 2px solid #9d43d2;
-  border-radius: 0;
 }
 
 #zen-summary {
