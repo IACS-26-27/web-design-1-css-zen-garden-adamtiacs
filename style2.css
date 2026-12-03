@@ -3,7 +3,11 @@
  * Design name: [your design name]
  * Portfolio: [your published portfolio URL, when ready]
  * License: [choose a license]
- * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
+ * Acknowledgments/Sources:
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked to put the IACS CSS Zen
+ *   Garden title large and left, keep the GTA 6 background to the top area,
+ *   and arrange information left to right below it. Help: added a header
+ *   image and responsive grid layout. Preview verification pending.
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
 * { box-sizing: border-box; }
@@ -13,3 +17,60 @@ h1, h2, h3, h4 { line-height: 1.2; }
 a { color: #174c82; }
 a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
 /* Design the layout and all three sidebar menus yourself. */
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Put the IACS CSS Zen Garden text big on the left, keep
+   the GTA 6 background around the top area only, then put the information
+   below it flowing left to right." */
+.page-wrapper {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.page-wrapper > header {
+  min-height: 24rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  color: #fff;
+  background:
+    linear-gradient(90deg, rgba(20, 10, 30, 0.65), transparent),
+    url("images/Vice_City_Image.png") center / cover;
+}
+
+.page-wrapper > header h1 {
+  max-width: 12ch;
+  font-size: clamp(3rem, 8vw, 6rem);
+  text-align: left;
+}
+
+.page-wrapper > header h2 {
+  text-align: left;
+}
+
+.intro,
+.main.supporting,
+.sidebar .wrapper {
+  display: grid;
+  gap: 1rem;
+}
+
+.intro > *,
+.main.supporting > *,
+.sidebar .wrapper > * {
+  padding: 1rem;
+}
+
+@media (min-width: 48rem) {
+  .intro {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .main.supporting,
+  .sidebar .wrapper {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+/* AI-generated code ends here */
