@@ -24,6 +24,10 @@
  *   better match the typography. Help: replaced the mixed hues with a
  *   coordinated pink, coral, and lavender palette. Preview verification
  *   pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked for animation on the
+ *   header picture and its title text. Help: added a brief background pan
+ *   and title entrance, with reduced-motion support. Preview verification
+ *   pending.
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
 * { box-sizing: border-box; }
@@ -141,5 +145,50 @@ a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
 .main.supporting a,
 .sidebar .wrapper a {
   color: #6b247f;
+}
+/* AI-generated code ends here */
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Add animation or transition to the picture and headers
+   inside the picture." */
+.page-wrapper > header {
+  animation: hero-image-pan 1.2s ease-out both;
+}
+
+.page-wrapper > header h1,
+.page-wrapper > header h2 {
+  animation: hero-heading-enter 700ms ease-out both;
+}
+
+.page-wrapper > header h2 {
+  animation-delay: 150ms;
+}
+
+@keyframes hero-image-pan {
+  from {
+    background-position: 0 0, center 56%;
+  }
+  to {
+    background-position: 0 0, center center;
+  }
+}
+
+@keyframes hero-heading-enter {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-wrapper > header,
+  .page-wrapper > header h1,
+  .page-wrapper > header h2 {
+    animation: none;
+  }
 }
 /* AI-generated code ends here */
