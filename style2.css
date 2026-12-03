@@ -40,6 +40,9 @@
  * - AI: Copilot SDK in VS Code, 2026-12-03. Clarified that only the link
  *   should highlight. Help: moved the pink-purple hover/focus highlight
  *   from the card to the link itself. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked to set the article and
+ *   menu headings, including Honors requirements, to #B81D72. Help:
+ *   applied that pink to those headings. Preview verification pending.
  * - Font: Poppins, Google Fonts (https://fonts.google.com/specimen/Poppins),
  *   SIL Open Font License 1.1.
  **********************************/
@@ -167,6 +170,18 @@ a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
   background: #f7c4c0;
 }
 
+/* AI-generated code ends here */
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Set The Road to Enlightenment, So What is This About?,
+   Rules of the Garden, Requirements, Honors requirements, Select a Design,
+   Archives, and Resources to #B81D72." */
+.intro h3,
+.main.supporting h3,
+.sidebar .wrapper h3,
+#zen-requirements h4 {
+  color: #B81D72;
+}
 /* AI-generated code ends here */
 
 /* AI-generated code starts here — tool: Copilot SDK in VS Code
