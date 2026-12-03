@@ -34,6 +34,12 @@
  * - AI: Copilot SDK in VS Code, 2026-12-03. Asked to use Poppins from
  *   Google Fonts. Help: applied Poppins site-wide with a sans-serif
  *   fallback. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked for links to highlight
+ *   their box in GTA 6 pink/purple on hover. Help: added a card highlight
+ *   for hovered and keyboard-focused links. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Clarified that only the link
+ *   should highlight. Help: moved the pink-purple hover/focus highlight
+ *   from the card to the link itself. Preview verification pending.
  * - Font: Poppins, Google Fonts (https://fonts.google.com/specimen/Poppins),
  *   SIL Open Font License 1.1.
  **********************************/
@@ -161,10 +167,26 @@ a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
   background: #f7c4c0;
 }
 
+/* AI-generated code ends here */
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Only the link should highlight pink/purple on hover." */
 .intro a,
 .main.supporting a,
 .sidebar .wrapper a {
   color: #6b247f;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+.intro a:hover,
+.main.supporting a:hover,
+.sidebar .wrapper a:hover,
+.intro a:focus-visible,
+.main.supporting a:focus-visible,
+.sidebar .wrapper a:focus-visible {
+  color: #fff;
+  background-color: #9d43d2;
+  cursor: pointer;
 }
 /* AI-generated code ends here */
 
@@ -209,6 +231,12 @@ a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
   .page-wrapper > header h1,
   .page-wrapper > header h2 {
     animation: none;
+  }
+
+  .intro a,
+  .main.supporting a,
+  .sidebar .wrapper a {
+    transition: none;
   }
 }
 /* AI-generated code ends here */
