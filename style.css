@@ -24,6 +24,9 @@
  * - AI: Copilot SDK in VS Code, 2026-12-07. Asked to make the boxes fit on
  *   mobile; help: stacked the layout and reduced mobile spacing and type sizes.
  *   Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-07. Asked to adjust medium and wide
+ *   screen rules; help: retained two columns at medium width and expanded the
+ *   centered layout and spacing on wide screens. Preview verification pending.
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
@@ -205,8 +208,53 @@ p {
 }
 /* AI-generated code ends here */
 
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Adjust the medium width rules and wide screen rules."
+   Student chose to keep two columns at medium widths. */
 /* BEGIN MEDIUM WIDTH RULES */
-@media only screen and (min-width: 768px) and (max-width: 1399px) {}
+@media only screen and (min-width: 768px) and (max-width: 1399px) {
+  .page-wrapper {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 16px;
+    padding: 12px;
+  }
+
+  .page-wrapper > .intro,
+  .page-wrapper > .sidebar .wrapper {
+    gap: 16px;
+  }
+
+  .page-wrapper > header,
+  .page-wrapper > .intro > *,
+  .page-wrapper > .main > *,
+  .page-wrapper > .sidebar .wrapper > * {
+    min-width: 0;
+    gap: 10px;
+    padding: 16px;
+  }
+}
 
 /* BEGIN WIDE SCREEN RULES */
-@media only screen and (min-width: 1400px) {}
+@media only screen and (min-width: 1400px) {
+  .page-wrapper {
+    max-width: 72rem;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 32px;
+    padding: 24px;
+  }
+
+  .page-wrapper > .intro,
+  .page-wrapper > .sidebar .wrapper {
+    gap: 32px;
+  }
+
+  .page-wrapper > header,
+  .page-wrapper > .intro > *,
+  .page-wrapper > .main > *,
+  .page-wrapper > .sidebar .wrapper > * {
+    min-width: 0;
+    gap: 16px;
+    padding: 24px;
+  }
+}
+/* AI-generated code ends here */
