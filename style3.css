@@ -86,16 +86,15 @@ a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
   transition: background-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
 }
 
-.sidebar a.design-name {
-  width: 100%;
-  border-color: #ff80bd;
-  background: #ff80bd;
-  color: #241833;
-}
-
+.sidebar a.design-name,
 .sidebar #design-archives a,
 .sidebar #zen-resources a {
   width: 100%;
+}
+
+.sidebar a.design-name {
+  background: #ff80bd;
+  color: #241833;
 }
 
 .sidebar a:hover {
