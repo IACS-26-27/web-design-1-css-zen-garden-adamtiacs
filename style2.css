@@ -43,6 +43,9 @@
  * - AI: Copilot SDK in VS Code, 2026-12-03. Asked to set the article and
  *   menu headings, including Honors requirements, to #B81D72. Help:
  *   applied that pink to those headings. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-07. Asked to center the headings
+ *   at mobile width. Help: centered the hero content and all heading text
+ *   in the mobile breakpoint. Preview verification pending.
  * - Font: Poppins, Google Fonts (https://fonts.google.com/specimen/Poppins),
  *   SIL Open Font License 1.1.
  **********************************/
@@ -256,10 +259,24 @@ a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
 }
 /* AI-generated code ends here */
 
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "For style2.css mobile screen rules, center the headers." */
 /* BEGIN MOBILE RULES */
 @media only screen and (max-width: 767px) {
+  .page-wrapper > header {
+    align-items: center;
+  }
 
+  h1,
+  h2,
+  h3,
+  h4,
+  .page-wrapper > header h1,
+  .page-wrapper > header h2 {
+    text-align: center;
+  }
 }
+/* AI-generated code ends here */
 
 /* BEGIN MEDIUM WIDTH RULES */
 @media only screen and (min-width: 768px) and (max-width: 1399px) {
