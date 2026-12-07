@@ -3,13 +3,127 @@
  * Design name: [your design name]
  * Portfolio: [your published portfolio URL, when ready]
  * License: [choose a license]
- * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
+ * Acknowledgments/Sources:
+ * - AI: Copilot SDK in VS Code, 2026-12-07. Request: make the existing links a
+ *   responsive, pink GTA 6-inspired menu in a grid sidebar; use pixels and simplify.
+ *   Help received: CSS grid placement and pink button, hover, and focus styling.
+ *   My changes/checks: CSS added and simplified with AI assistance; visual
+ *   verification is pending.
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
 * { box-sizing: border-box; }
 body { margin: 0; background: #f2e9df; color: #20242a; font-family: system-ui, sans-serif; line-height: 1.6; }
-.page-wrapper { max-width: 60rem; margin: auto; padding: 1rem; background: #fff; }
 h1, h2, h3, h4 { line-height: 1.2; }
 a { color: #174c82; }
 a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
 /* Design the layout and all three sidebar menus yourself. */
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Make the existing links a responsive pink GTA 6-themed menu;
+   use a grid sidebar that scrolls with the page, in pixels, and simplify the code." */
+.page-wrapper {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(224px, 288px);
+  grid-template-areas:
+    "banner sidebar"
+    "intro sidebar"
+    "main sidebar";
+  gap: 24px;
+  max-width: 1216px;
+  margin: auto;
+  padding: 16px;
+  background: #fff;
+}
+
+.page-wrapper > header { grid-area: banner; }
+#zen-intro { grid-area: intro; }
+#zen-supporting { grid-area: main; }
+.sidebar { grid-area: sidebar; }
+
+.sidebar .wrapper { display: grid; gap: 16px; }
+
+#design-selection,
+#design-archives,
+#zen-resources {
+  padding: 16px;
+  border: 1px solid #61304f;
+  border-radius: 16px;
+  background: #241833;
+  color: #fff0f7;
+}
+
+.sidebar h3 { margin: 0 0 12px; color: #ff80bd; }
+
+.sidebar ul {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sidebar li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 9px;
+}
+
+.sidebar a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 7px 12px;
+  border: 1px solid #ff80bd;
+  border-radius: 999px;
+  background: #422442;
+  color: #fff;
+  font-weight: 650;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.sidebar a.design-name {
+  width: 100%;
+  border-color: #ff80bd;
+  background: #ff80bd;
+  color: #241833;
+}
+
+.sidebar #design-archives a,
+.sidebar #zen-resources a {
+  width: 100%;
+}
+
+.sidebar a:hover {
+  transform: translateY(-2px);
+  background: #ff3e9d;
+  box-shadow: 0 6px 14px rgb(255 62 157 / 30%);
+  color: #241833;
+}
+
+.sidebar a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 864px) {
+  .page-wrapper {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "banner"
+      "intro"
+      "main"
+      "sidebar";
+    gap: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sidebar a { transition: none; }
+  .sidebar a:hover { transform: none; }
+}
+/* AI-generated code ends here */
