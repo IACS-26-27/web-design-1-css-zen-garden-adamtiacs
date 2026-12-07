@@ -4,11 +4,12 @@
  * Portfolio: [your published portfolio URL, when ready]
  * License: [choose a license]
  * Acknowledgments/Sources:
- * - AI: Copilot SDK in VS Code, 2026-12-07. Request: make the existing links a
- *   responsive, pink GTA 6-inspired menu in a grid sidebar; use pixels and simplify.
- *   Help received: CSS grid placement and pink button, hover, and focus styling.
- *   My changes/checks: CSS added and simplified with AI assistance; visual
- *   verification is pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-07. Requests: make a responsive pink
+ *   menu, simplify its CSS, center the section text, and add a GTA-inspired
+ *   sunset background with readable colors and typography.
+ *   Help received: CSS grid, menu styling, a CSS gradient, and a serif heading font.
+ *   My changes/checks: student selected a CSS sunset, dark-plum panels, warm
+ *   white text, and editorial serif headings; visual verification is pending.
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
 * { box-sizing: border-box; }
@@ -19,8 +20,10 @@ a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
 /* Design the layout and all three sidebar menus yourself. */
 
 /* AI-generated code starts here — tool: Copilot SDK in VS Code
-   Student prompt: "Make the existing links a responsive pink GTA 6-themed menu;
-   use a grid sidebar that scrolls with the page, in pixels, and simplify the code." */
+   Student prompts: "Make the existing links a responsive pink GTA 6-themed menu;
+   use a grid sidebar that scrolls with the page, in pixels, and simplify the code."
+   "Center the section text and add a GTA-inspired sunset background with matching,
+   readable colors and typography." */
 .page-wrapper {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(224px, 288px);
@@ -32,7 +35,9 @@ a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
   max-width: 1216px;
   margin: auto;
   padding: 16px;
-  background: #fff;
+  background: rgb(36 24 51 / 92%);
+  color: #fff0f7;
+  text-align: center;
 }
 
 .page-wrapper > header { grid-area: banner; }
@@ -108,6 +113,18 @@ a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
   outline: 3px solid #fff;
   outline-offset: 3px;
 }
+
+body {
+  background: linear-gradient(145deg, #ff80bd, #ffad7a 48%, #713d72);
+  background-attachment: fixed;
+  color: #fff0f7;
+}
+
+h1, h2, h3, h4 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+a { color: #ffb6d6; }
 
 @media (max-width: 864px) {
   .page-wrapper {
