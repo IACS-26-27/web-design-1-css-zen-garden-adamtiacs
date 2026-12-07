@@ -21,6 +21,9 @@
  *   up by removing the large gap below the title. Help: changed the grid
  *   rows so Requirements no longer determines the title row's height.
  *   Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-07. Asked to make the boxes fit on
+ *   mobile; help: stacked the layout and reduced mobile spacing and type sizes.
+ *   Preview verification pending.
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
@@ -162,3 +165,48 @@ h4,
 p {
   text-align: center;
 }
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "For style.css mobile screen rules, make the boxes fit,
+   condense them, and reduce the font size when needed." */
+@media only screen and (max-width: 767px) {
+  .page-wrapper {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "header"
+      "intro"
+      "requirements"
+      "explanation"
+      "participation"
+      "sidebar";
+    gap: 12px;
+    padding: 8px;
+  }
+
+  .page-wrapper > .intro,
+  .page-wrapper > .sidebar .wrapper {
+    gap: 12px;
+  }
+
+  .page-wrapper > header,
+  .page-wrapper > .intro > *,
+  .page-wrapper > .main > *,
+  .page-wrapper > .sidebar .wrapper > * {
+    min-width: 0;
+    gap: 8px;
+    padding: 12px;
+  }
+
+  body { font-size: 15px; }
+  h1 { font-size: 30px; }
+  h2 { font-size: 21px; }
+  h3 { font-size: 18px; }
+  h4 { font-size: 16px; }
+}
+/* AI-generated code ends here */
+
+/* BEGIN MEDIUM WIDTH RULES */
+@media only screen and (min-width: 768px) and (max-width: 1399px) {}
+
+/* BEGIN WIDE SCREEN RULES */
+@media only screen and (min-width: 1400px) {}
