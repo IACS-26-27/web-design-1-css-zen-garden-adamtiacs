@@ -46,6 +46,14 @@
  * - AI: Copilot SDK in VS Code, 2026-12-07. Asked to center the headings
  *   at mobile width. Help: centered the hero content and all heading text
  *   in the mobile breakpoint. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-10. Asked to create the medium-width
+ *   and wide-screen rules for this stylesheet. Help: added expanded medium
+ *   spacing and a 12-column wide layout for the article sections. Verification
+ *   pending in the browser at 768px and 1440px.
+ * - AI: Copilot SDK in VS Code, 2026-12-10. Asked what the selectors and Grid
+ *   terms in the new responsive rules mean. Help: explained child selectors,
+ *   media queries, grid tracks, minmax(), fr units, and grid-column placement.
+ *   Student visual verification is still pending.
  * - Font: Poppins, Google Fonts (https://fonts.google.com/specimen/Poppins),
  *   SIL Open Font License 1.1.
  **********************************/
@@ -280,10 +288,119 @@ a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
 
 /* BEGIN MEDIUM WIDTH RULES */
 @media only screen and (min-width: 768px) and (max-width: 1399px) {
+  /* AI-generated code starts here — tool: Copilot SDK in VS Code
+     Student prompt: "Create the medium width rules for style2.css." */
+  .page-wrapper {
+    max-width: 1120px;
+    padding: 24px;
+  }
 
+  .page-wrapper > header {
+    min-height: 432px;
+    padding: 40px;
+  }
+
+  .page-wrapper > header h1 {
+    font-size: clamp(64px, 8vw, 88px);
+  }
+
+  .intro,
+  .main.supporting,
+  .sidebar .wrapper {
+    gap: 20px;
+  }
+
+  .intro h3,
+  .main.supporting h3,
+  .sidebar .wrapper h3,
+  #zen-requirements h4 {
+    text-align: left;
+  }
+
+  .intro > *,
+  .main.supporting > *,
+  .sidebar .wrapper > * {
+    padding: 24px;
+  }
+
+  .sidebar .wrapper {
+    align-items: stretch;
+  }
+
+  .sidebar ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+  /* AI-generated code ends here */
 }
 
 /* BEGIN WIDE SCREEN RULES */
 @media only screen and (min-width: 1400px) {
-  
+  /* AI-generated code starts here — tool: Copilot SDK in VS Code
+     Student prompt: "Create the wide screen rules for style2.css." */
+  .page-wrapper {
+    max-width: 1400px;
+    padding: 32px;
+  }
+
+  .page-wrapper > header {
+    min-height: 520px;
+    padding: 56px;
+  }
+
+  .page-wrapper > header h1 {
+    max-width: 10ch;
+    font-size: 96px;
+  }
+
+  .intro,
+  .main.supporting,
+  .sidebar .wrapper {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  #zen-summary {
+    grid-column: 1 / span 5;
+  }
+
+  #zen-preamble {
+    grid-column: 6 / -1;
+  }
+
+  #zen-explanation {
+    grid-column: 1 / span 5;
+  }
+
+  #zen-participation {
+    grid-column: 6 / span 3;
+  }
+
+  #zen-requirements {
+    grid-column: 9 / -1;
+  }
+
+  #design-selection {
+    grid-column: 1 / span 4;
+  }
+
+  #design-archives {
+    grid-column: 5 / span 4;
+  }
+
+  #zen-resources {
+    grid-column: 9 / -1;
+  }
+
+  .intro > *,
+  .main.supporting > *,
+  .sidebar .wrapper > * {
+    padding: 32px;
+  }
+
+  .sidebar ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+  /* AI-generated code ends here */
 }
